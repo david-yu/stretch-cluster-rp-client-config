@@ -1,0 +1,12 @@
+[package]
+name = "stretch-cluster-clients"
+version = "0.1.0"
+edition = "2021"
+description = "Redpanda stretch cluster client examples (rust-rdkafka)"
+
+# rust-rdkafka wraps librdkafka: follower fetching (client.rack) is supported;
+# KIP-1123 rack-aware partitioning is not implemented in librdkafka yet — use
+# server-side leader pinning for producer locality.
+[dependencies]
+rdkafka = { version = "0.39", features = ["cmake-build"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }

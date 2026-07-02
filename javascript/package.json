@@ -1,0 +1,13 @@
+{
+  "name": "stretch-cluster-clients",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Redpanda stretch cluster client examples (@confluentinc/kafka-javascript)",
+  "scripts": {
+    "producer": "node producer.js",
+    "consumer": "node consumer.js"
+  },
+  "dependencies": {
+    "@confluentinc/kafka-javascript": "^1.10.0"
+  }
+}
